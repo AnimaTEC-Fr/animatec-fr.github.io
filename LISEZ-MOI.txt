@@ -1,0 +1,17 @@
+ANIMATEC — VERSION 2.0 — 13/12/2026
+
+DÉPLOIEMENT : décompresser puis glisser uniquement le dossier plaquette
+à la racine du dépôt GitHub, branche main. Valider les remplacements.
+Ne pas remplacer index.html à la racine du dépôt.
+Adresse : https://animatec-fr.github.io/plaquette/
+Le QR code existant reste valable.
+
+MAINTENANCE : index.html = couverture ; page-02.html = sommaire ;
+page-03.html à page-09.html = autres pages. style.css = styles communs ;
+navigation.js = clavier ; images/ = rendus du PDF ; presentation.pdf = source.
+Les zones du sommaire sont exprimées en pourcentage dans page-02.html.
+En cas de nouvelle mise en page, recalculer ces zones.
+
+HISTORIQUE : V2.0 — nouveau PDF, coordonnées visibles, code indenté et
+commenté en français, script commun, téléchargement du PDF original.
+Les coordonnées sont publiques après publication.
